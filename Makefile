@@ -2,6 +2,7 @@ hello.txt:
 	echo "hello world!" > hello.txt
 
 #if the variable is set to a profile,this should work for all
+PICO_TOOLCHAIN_PATH?=~/.pico-sdk/toolchain/13_2_Rel1
 CPP=$(PICO_TOOLCHAIN_PATH)/bin/arm-none-eabi-cpp
 CC=$(PICO_TOOLCHAIN_PATH)/bin/arm-none-eabi-gcc
 AS=$(PICO_TOOLCHAIN_PATH)/bin/arm-none-eabi-as
