@@ -1,8 +1,7 @@
 hello.txt:
 	echo "hello world!" > hello.txt
 
-#this is not the right path for our local machines
-PICO_TOOLCHAIN_PATH?=~/.pico-sdk/toolchain/13_2_Rel1
+#if the variable is set to a profile,this should work for all
 CPP=$(PICO_TOOLCHAIN_PATH)/bin/arm-none-eabi-cpp
 
 main.i: main.c
