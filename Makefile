@@ -1,5 +1,4 @@
-hello.txt:
-	echo "hello world!" > hello.txt
+
 
 #if the variable is set to a profile,this should work for all
 PICO_TOOLCHAIN_PATH?=~/.pico-sdk/toolchain/13_2_Rel1
@@ -11,6 +10,9 @@ SRC=main.c second.c
 OBJS=$(patsubst %.c,%.o,$(SRC))
 
 all: firmware.elf
+
+hello.txt:
+	echo "hello world!" > hello.txt
 
 firmware.elf: $(OBJS)
 	$(LD) -o $@ $^
