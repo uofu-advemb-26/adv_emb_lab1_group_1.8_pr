@@ -27,7 +27,7 @@ firmware.elf: $(OBJS)
 	$(AS) $< -o $@
 
 clean:
-	rm -f main.i hello.txt
+	rm -f *.i *.o *.s *.elf hello.txt
 
 .PHONY: 
 	clean
